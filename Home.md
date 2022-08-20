@@ -1,12 +1,14 @@
-# Welcome to some obscure testing page
+# Welcome to vnStat wiki
 
-I'm guessing this page named "Home" is the index page here? Must be.
+For basic project information, see the [README.md](https://github.com/vergoh/vnstat/blob/master/README.md).
 
-[Install documentation](Install) - it's worth noting that the GitHub page editor preview will show the link to point to something under the Home page path when the actual rendering once saved doesn't do that.
+## How to install or upgrade
 
-## Distribution specific install instructions using source package
+For generic install instructions, see [INSTALL.md](https://github.com/vergoh/vnstat/blob/master/INSTALL.md) or [INSTALL_BSD.md](https://github.com/vergoh/vnstat/blob/master/INSTALL_BSD.md).
 
-Most instructions cover also older distribution releases instead of only the latest.
+Upgrading an existing installation work by installing a new version on top of the existing install. New configuration options are documented in [UPGRADE.md](https://github.com/vergoh/vnstat/blob/master/UPGRADE.md).
+
+Detailed install instructions for the latest vnStat release for several distribution, including older distribution releases:
 
 - [Arch](Installing-vnStat-in-Arch)
 - [CentOS](Installing-vnStat-in-CentOS)
@@ -14,3 +16,25 @@ Most instructions cover also older distribution releases instead of only the lat
 - [OpenSUSE](Installing-vnStat-in-OpenSUSE)
 - [Red Hat Enterprise Linux](Installing-vnStat-in-RHEL)
 - [Ubuntu](Installing-vnStat-in-Ubuntu)
+
+Other alternatives:
+
+- [Docker](https://github.com/vergoh/vnstat-docker)
+
+## Usage documentation
+
+### Man pages
+
+Latest release:
+
+- [vnstat](http://humdi.net/vnstat/man/vnstat.html) - main command
+- [vnstatd](http://humdi.net/vnstat/man/vnstatd.html) - daemon process
+- [vnstati](http://humdi.net/vnstat/man/vnstati.html) - image output
+- [vnstat.conf](http://humdi.net/vnstat/man/vnstat.conf.html) - configuration file
+
+Man pages for older releases can be found from [https://humdi.net/vnstat/man/](https://humdi.net/vnstat/man/).
+
+### Topic specific
+
+- foo
+- bar
