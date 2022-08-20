@@ -31,7 +31,7 @@ apt-get update
 apt-get install make gcc libc6-dev wget libsqlite3-0 libsqlite3-dev
 ```
 
-**if** image output support is also wanted, install extra development packages
+**optional** additional packages for image output support
 
 ```text
 apt-get install libgd3 libgd-dev
@@ -91,7 +91,7 @@ apt-get update
 apt-get install make gcc libc6-dev wget libsqlite3-0 libsqlite3-dev
 ```
 
-**if** image output support is also wanted, install extra development packages
+**optional** additional packages for image output support
 
 ```text
 apt-get install libgd2-xpm libgd2-xpm-dev
