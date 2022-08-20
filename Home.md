@@ -9,4 +9,8 @@ I'm guessing this page named "Home" is the index page here? Must be.
 Most instructions cover also older distribution releases instead of only the latest.
 
 - [Arch](Installing-vnStat-in-Arch)
+- [CentOS](Installing-vnStat-in-CentOS)
 - [Debian](Installing-vnStat-in-Debian)
+- [OpenSUSE](Installing-vnStat-in-OpenSUSE)
+- [Red Hat Enterprise Linux](Installing-vnStat-in-RHEL)
+- [Ubuntu](Installing-vnStat-in-Ubuntu)
