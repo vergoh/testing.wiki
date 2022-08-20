@@ -10,12 +10,12 @@ Upgrading an existing installation work by installing a new version on top of th
 
 Detailed install instructions for the latest vnStat release for several distribution, including older distribution releases:
 
-- [Arch](Installing-vnStat-in-Arch)
-- [CentOS](Installing-vnStat-in-CentOS)
-- [Debian](Installing-vnStat-in-Debian)
-- [OpenSUSE](Installing-vnStat-in-OpenSUSE)
-- [Red Hat Enterprise Linux](Installing-vnStat-in-RHEL)
-- [Ubuntu](Installing-vnStat-in-Ubuntu)
+- [Arch](Install-in-Arch.md)
+- [CentOS](Install-in-CentOS.md)
+- [Debian](Install-in-Debian.md)
+- [OpenSUSE](Install-in-OpenSUSE.md)
+- [Red Hat Enterprise Linux](Install-in-RHEL.md)
+- [Ubuntu](Install-in-Ubuntu.md)
 
 Other alternatives:
 
@@ -36,5 +36,4 @@ Man pages for older releases can be found from [https://humdi.net/vnstat/man/](h
 
 ### Topic specific
 
-- foo
-- bar
+- [Real time monitoring modes](Usage-%23-Real-time-monitoring-modes.md)
