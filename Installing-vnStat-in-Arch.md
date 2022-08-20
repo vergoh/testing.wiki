@@ -14,21 +14,21 @@ Arch is a rolling release distribution and the vnStat package in the official Ar
 
 As root, install vnStat from the official repository
 
-~~~ bash
+```text
 pacman -S vnstat
-~~~
+```
 
 Enable and start the service
 
-~~~ bash
+```text
 systemctl enable vnstat
 systemctl start vnstat
-~~~
+```
 
 Verify that daemon process got started
 
-~~~ bash
+```text
 pgrep -c vnstatd
-~~~
+```
 
 which should reply "1". A reply of "0" indicates that the process has failed to start.
