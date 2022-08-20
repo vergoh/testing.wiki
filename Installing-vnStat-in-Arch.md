@@ -3,7 +3,6 @@
 These instructions assume
 
 - access to 'root' account or user with admin permissions
-- use only distribution version specific instructions
 - some basic Linux skills
 - commands aren't copypasted blindly
 - that the process is stopped in case of errors
@@ -12,10 +11,16 @@ These instructions assume
 
 Arch is a rolling release distribution and the vnStat package in the official Arch Community repository is usually updated within a week from a new vnStat release. As a result, compiling and installing vnStat from the source package isn't usually needed for getting the latest version.
 
-As root, install vnStat from the official repository
+Install without image output support
 
 ```text
 pacman -S vnstat
+```
+
+**or** with image output support
+
+```text
+pacman -S vnstat vnstati
 ```
 
 Enable and start the service
