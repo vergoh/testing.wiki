@@ -2,7 +2,12 @@ In addition to output features using the data store by the daemon to the databas
 
 ## `-tr` / `--traffic`
 
-Calculates the traffic for the default or given interfaces for 5 seconds (default, unless otherwise specified) and then shows the result in human readable format or in json format if `--json` is also used.
+Calculates the traffic for the default or given interfaces for 5 seconds (default, unless otherwise specified) and then shows the result in human readable format.
+
+Supported additional parameters:
+
+- `--json` - output in json format
+- `-ru` / `--rateunit` - switch between bytes/s and bits/s, overrides `RateUnit` from configuration file
 
 Command examples:
 
@@ -29,7 +34,13 @@ $ vnstat -tr 2 --json
 
 ## `-l` / `--live`
 
-Displays current transfer rate for the selected interface in real time until interrupted. Statistics will be shown after interruption if the runtime was more than 10 seconds. An optional mode parameter can be used to select  between  the  displaying of packets per second (mode `0`) and transfer counters (mode `1`) during execution. `--style` can also be used to affect the layout of the output. The output will be in json format if used in combination with `--json` option.
+Displays current transfer rate for the selected interface in real time until interrupted. Statistics will be shown after interruption if the runtime was more than 10 seconds. An optional mode parameter can be used to select  between  the  displaying of packets per second (mode `0`) and transfer counters (mode `1`) during execution.
+
+Supported additional parameters:
+
+- `--json` - output in json format
+- `--style 4` - output a new line every 2 seconds instead of reusing one line
+- `-ru` / `--rateunit` - switch between bytes/s and bits/s, overrides `RateUnit` from configuration file
 
 Command examples:
 

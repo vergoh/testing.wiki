@@ -6,7 +6,7 @@ For basic project information, see the [README.md](https://github.com/vergoh/vns
 
 For generic install instructions, see [INSTALL.md](https://github.com/vergoh/vnstat/blob/master/INSTALL.md) or [INSTALL_BSD.md](https://github.com/vergoh/vnstat/blob/master/INSTALL_BSD.md).
 
-Upgrading an existing installation work by installing a new version on top of the existing install. New configuration options are documented in [UPGRADE.md](https://github.com/vergoh/vnstat/blob/master/UPGRADE.md).
+Upgrading an existing installation can be done by installing a new version on top of the existing installation. New configuration options are documented in [UPGRADE.md](https://github.com/vergoh/vnstat/blob/master/UPGRADE.md).
 
 Detailed install instructions for the latest vnStat release for several distribution, including older distribution releases:
 
@@ -36,4 +36,8 @@ Man pages for older releases can be found from [https://humdi.net/vnstat/man/](h
 
 ### Topic specific
 
+- [Configuration file basics](Usage-%23-Configuration-file-basics.md)
+- [Command line basics](Usage-%23-Command-line-basics.md)
+- [Error messages explained](Usage-%23-Error-messages-explained.md)
 - [Real time monitoring modes](Usage-%23-Real-time-monitoring-modes.md)
+- [Limit alerts](Usage-%23-Limit-alerts.md)
