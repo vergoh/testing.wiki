@@ -36,8 +36,8 @@ Man pages for older releases can be found from [https://humdi.net/vnstat/man/](h
 
 ### Topic specific
 
-- [Configuration file basics](Usage-#-Configuration-file-basics)
-- [Command line basics](Usage-#-Command-line-basics)
-- [Error messages explained](Usage-#-Error-messages-explained)
-- [Real time monitoring modes](Usage-#-Real-time-monitoring-modes)
-- [Limit alerts](Usage-#-Limit-alerts)
+- [Configuration file basics](Usage-%23-Configuration-file-basics)
+- [Command line basics](Usage-%23-Command-line-basics)
+- [Error messages explained](Usage-%23-Error-messages-explained)
+- [Real time monitoring modes](Usage-%23-Real-time-monitoring-modes)
+- [Limit alerts](Usage-%23-Limit-alerts)
