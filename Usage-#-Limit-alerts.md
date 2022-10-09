@@ -1,4 +1,4 @@
-The `--alert` functionality, added in version 2.9, allows defining conditional behaviour depending on set traffic limits or estimates. The condition is evaluated during command execution (= not stored in the database) and makes it possible, for example, to send an email or perform other actions if a period specific traffic quota has been reached or is projected to be reached before the period ends.
+The `--alert` functionality, added in version 2.9, allows defining conditional behaviour depending on set traffic limits or estimates. The condition is evaluated during command execution (= not stored in the database) and makes it possible, for example, to send an email or perform other actions if a period specific traffic limit has been reached or is projected to be reached before the period ends.
 
 ## Parameters explained
 
@@ -13,7 +13,7 @@ The usage description for the `--alert` functionality can be found from the `vns
 5. limit
 6. unit for limit
 
-In addition, an interface needs to be explicitly specified using the `-i` / `--interface` option.
+In addition, an interface needs to be explicitly specified using the `-i` / `--iface` option.
 
 ### Output mode
 
@@ -69,7 +69,7 @@ All of the following units are supported:
 
 ## Output explained
 
-Using `vnstat --interface enp4s0 --alert 1 0 m total 5 GiB` as command in an environment where the 5 GiB monhly limit hasn't been reached, the output looks the following:
+Using `vnstat -i enp4s0 --alert 1 0 m total 5 GiB` as command in an environment where the 5 GiB monhly limit hasn't been reached, the output looks the following:
 
 ```text
    enp4s0 at 2022-10-09 21:35:00 for month 2022-10
@@ -103,15 +103,15 @@ With the following criterias and assumptions:
 
 This results in the command being:
 
-`vnstat --interface eth0 --alert 1 0 m total 500 GiB`
+`vnstat -i eth0 --alert 1 0 m total 500 GiB`
 
 For sending the output by email, the `sendmail` command is added with the recipient address:
 
-`vnstat --interface eth0 --alert 1 0 m total 500 GiB | sendmail user@company.com`
+`vnstat -i eth0 --alert 1 0 m total 500 GiB | sendmail user@company.com`
 
 Finally, this can be combined as a cron entry for sending the report daily at midnight:
 
-`0 0 * * * vnstat --interface eth0 --alert 1 0 m total 500 GiB | sendmail user@company.com`
+`0 0 * * * vnstat -i eth0 --alert 1 0 m total 500 GiB | sendmail user@company.com`
 
 ### Command execution when quota reached
 
@@ -120,10 +120,10 @@ Finally, this can be combined as a cron entry for sending the report daily at mi
 
 This results in the command being:
 
-`vnstat --interface eth0 --alert 0 3 m tx 2 TiB`
+`vnstat -i eth0 --alert 0 3 m tx 2 TiB`
 
 Output mode is set to `0` as no output is wanted, exit code behaviour is set to `3` for indicating when the limit has been reached and allowing to chain commands:
 
-`vnstat --interface eth0 --alert 0 3 m tx 2 TiB || systemctl stop nginx`
+`vnstat -i eth0 --alert 0 3 m tx 2 TiB || systemctl stop nginx`
 
 Would result in `systemctl stop nginx` getting executed if more than 2 TiB of transmitted data has been seen for the current month when the command combination is executed while otherwise this wouldn't produce any output.

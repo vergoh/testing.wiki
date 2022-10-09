@@ -4,7 +4,7 @@ In the configuration file, any line starting with `#` or `;` are considered as i
 
 ## Interface
 
-Default interface for queries. The daemon ignores this option. Leave empty for automatic selection which will selects the interface with most overall traffic unless a specific interface with `-i / --interface` is used. Use to configure a different interface for default queries when there are multiple interfaces being monitored and the wanted interface doesn't match the automatic selection criteria.
+Default interface for queries. The daemon ignores this option. Leave empty for automatic selection which will selects the interface with most overall traffic unless a specific interface with `-i / --iface` is used. Use to configure a different interface for default queries when there are multiple interfaces being monitored and the wanted interface doesn't match the automatic selection criteria.
 
 ## Date output format
 
