@@ -8,7 +8,7 @@ For generic install instructions, see [INSTALL.md](https://github.com/vergoh/vns
 
 Upgrading an existing installation can be done by installing a new version on top of the existing installation. New configuration options are documented in [UPGRADE.md](https://github.com/vergoh/vnstat/blob/master/UPGRADE.md).
 
-Detailed install instructions for the latest vnStat release for several distribution, including older distribution releases:
+Detailed install instructions for the latest vnStat release for several distributions, including older distribution releases:
 
 - [Arch](Install-in-Arch)
 - [CentOS](Install-in-CentOS)
@@ -37,7 +37,8 @@ Man pages for older releases can be found from [https://humdi.net/vnstat/man/](h
 ### Topic specific
 
 - [Configuration file basics](Usage-%23-Configuration-file-basics)
-- [Command line basics](Usage-%23-Command-line-basics)
-- [Error messages explained](Usage-%23-Error-messages-explained)
+- [Command line basics TODO](Usage-%23-Command-line-basics)
+- [Error and warning messages explained](Usage-%23-Error-and-warning-messages-explained)
 - [Real time monitoring modes](Usage-%23-Real-time-monitoring-modes)
 - [Limit alerts](Usage-%23-Limit-alerts)
+- [Migrating data](Usage-%23-Migrating-data)
